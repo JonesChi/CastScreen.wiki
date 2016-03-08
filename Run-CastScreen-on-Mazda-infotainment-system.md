@@ -11,8 +11,8 @@ Steps to try CastScreen on your infotainment system.
 2. Install the CastScreen(castscreen-1.0.apk) Android APP on your Android device and enable debug mode on your device
 3. Push the "adb", "cs_receiver_arm", "wait_adb_arm.sh" into "/jci/scripts" on your Mazda infotainment system
 4. Change mode of these files "# chmod 755 adb wait_adb_arm.sh cs_receiver_arm"
-5. Add "/jci/scripts/wait_adb_arm.sh &" to /jci/scripts/stage_wifi.sh  (for auto start the castscreen reveiver)
-6. Execute "# ./wait_adb_arm.sh" or reboot
+5. Add "/jci/scripts/wait_adb_arm.sh &" into /jci/scripts/stage_wifi.sh  (for auto start the castscreen reveiver)
+6. Execute "# ./wait_adb_arm.sh" or reboot the infotainment system
 7. Connect your Android device with USB cable
 8. On Android, launch CastScreen, change setting to H264, 800x600@160, and 1 Mbps, then input **127.0.0.1** and press input receiver, then tap Start on right-up corner
 9. Here you go
